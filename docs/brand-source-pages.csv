@@ -1,0 +1,26 @@
+id,brand_name,legacy_path,source_url,provenance
+danfoss,"Danfoss",danfoss,https://www.eternalrise-a.com/danfoss,existing_website_reference
+finder,"Finder",finder,https://www.eternalrise-a.com/finder,existing_website_reference
+fuji,"Fuji Electric",fujielectric,https://www.eternalrise-a.com/fujielectric,existing_website_reference
+phoenix,"Phoenix Contact",phoenixcontact,https://www.eternalrise-a.com/phoenixcontact,existing_website_reference
+lenze,"Lenze",lenze,https://www.eternalrise-a.com/lenze,existing_website_reference
+pilz,"Pilz",pilz,https://www.eternalrise-a.com/pilz,existing_website_reference
+mitsubishi,"Mitsubishi Electric",mitsubishielectric,https://www.eternalrise-a.com/mitsubishielectric,existing_website_reference
+proface,"Pro-face",pro-face,https://www.eternalrise-a.com/pro-face,existing_website_reference
+schneider,"Schneider Electric",schneider,https://www.eternalrise-a.com/schneider,existing_website_reference
+yaskawa,"Yaskawa",yaskawa,https://www.eternalrise-a.com/yaskawa,existing_website_reference
+abb,"ABB",abb,https://www.eternalrise-a.com/abb,existing_website_reference
+pfannenberg,"Pfannenberg",pfannenberg,https://www.eternalrise-a.com/pfannenberg,existing_website_reference
+puls,"PULS",puls,https://www.eternalrise-a.com/puls,existing_website_reference
+contaclip,"Conta-Clip",contaclip,https://www.eternalrise-a.com/contaclip,existing_website_reference
+wenglor,"Wenglor",wenglor,https://www.eternalrise-a.com/wenglor,existing_website_reference
+togi,"TOGI",togi,https://www.eternalrise-a.com/togi,existing_website_reference
+pepperl,"Pepperl+Fuchs",pepperlfuchs,https://www.eternalrise-a.com/pepperlfuchs,existing_website_reference
+lapp,"LAPP",lappkabel,https://www.eternalrise-a.com/lappkabel,existing_website_reference
+omron,"Omron",omron,https://www.eternalrise-a.com/omron,existing_website_reference
+siemens,"Siemens",siemens,https://www.eternalrise-a.com/siemens,existing_website_reference
+thaiyasaki,"Thai Yasaki",thaiyasaki,https://www.eternalrise-a.com/thaiyasaki,existing_website_reference
+flexicon,"Flexicon",flexicon,https://www.eternalrise-a.com/flexicon,existing_website_reference
+emas,"EMAS",emas,https://www.eternalrise-a.com/emas,existing_website_reference
+tamco,"TAMCO",tamco,https://www.eternalrise-a.com/tamco,existing_website_reference
+patlite,"PATLITE",patlite,https://www.eternalrise-a.com/patlite,existing_website_reference
