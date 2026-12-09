@@ -49,7 +49,7 @@
       '<footer class="footer"><div class="container footer-grid"><div><div class="footer-logo-frame">' +
       '<img src="./assets/approved/company/eternal-rise-logo-reference.webp" alt="Eternal Rise Automation Co., Ltd." width="326" height="114"></div>' +
       '<p>' + esc(company.th) + '</p><p>Industrial automation products and engineering services.</p>' +
-      '<small>Design prototype — not an official company logo or production website.</small></div>' +
+      '<small>Design prototype — supplied company logo reference, high-resolution master pending.</small></div>' +
       '<div><strong>Explore</strong><a href="#/products">Products</a><a href="#/brands">Brands</a>' +
       '<a href="#/solutions">Solutions</a><a href="#/services">Services</a></div>' +
       '<div><strong>Company</strong><a href="#/about">About Us</a><a href="#/contact">Contact</a>' +
@@ -57,7 +57,7 @@
       '<div><strong>Contact</strong><p>' + esc(company.address) + '</p>' +
       '<a href="tel:+6621367992">' + esc(company.phone) + '</a>' +
       '<a href="' + esc(originalSite) + '" target="_blank" rel="noopener noreferrer">Original website ↗</a></div></div>' +
-      '<div class="container footer-bottom">© Eternal Rise Automation · Website V2 concept · Assets pending verification</div></footer>';
+      '<div class="container footer-bottom">© Eternal Rise Automation · Website V3 prototype · Product images pending approval</div></footer>';
   }
   function home() {
     return window.ERA_HOME.render({brands, categories, services, esc, go});

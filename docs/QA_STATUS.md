@@ -48,3 +48,10 @@ Do not merge or deploy before review.
 - Added real PLC/control cabinet and electrical connectivity photo cards; refined hero/engineering/manufacturing imagery.
 - Existing hash routes, search and RFQ draft behavior were not changed.
 - Still requires real browser visual QA and verification of image loading/performance; do not claim production readiness.
+
+## Homepage V3 — Industrial Product Studio (9 Dec 2026)
+- Replaced the whole Homepage module and stylesheet; old V1/V2 visual overrides removed.
+- Product-led hero, six navigation categories, two editorial showcases, brand list, engineering services, RFQ.
+- Search route and RFQ draft logic unchanged; full rendered-markup smoke test added.
+- Commercial product photography rights/inventory are NOT verified; never deploy until cleared.
+- CI static checks and manual browser/mobile visual QA must both pass before release.

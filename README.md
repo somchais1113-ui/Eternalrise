@@ -91,3 +91,7 @@ Stock photos are **not company-owned project photos**. Do not present them as co
 ## Real photography update — Homepage V2
 
 The homepage now prioritizes five verified-source photographs of real industrial PLC/control equipment, wiring and automation. It no longer uses the previous generic Pexels concept imagery. Source credits, license limitations and remaining production checks are in docs/REAL_IMAGE_ASSETS.md. Photos are illustrative third-party equipment, **not** Eternal Rise product inventory or completed projects. Images are remotely hosted during prototype development.
+
+## Current homepage — V3 Product Studio
+
+The current implementation is V3: a clean replacement for the previous Home visual layouts, built in src/pages/home.js and src/home.css. Product-led Modern Tech design uses real component packshots as **review-only third-party image references**; their commercial publishing rights and current product availability have not been verified. Existing product, category, brand, service and RFQ draft routes are unchanged. See docs/HOMEPAGE_V3_DESIGN.md before release.
