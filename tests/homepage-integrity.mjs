@@ -13,7 +13,7 @@ for(const route of ['products','brands','category/','services/','solutions','rfq
  assert(home.includes(route),`Homepage navigation path missing: ${route}`);
 assert(home.includes('id="global-search"'),'Search ID connected to existing event handler');
 assert(home.includes('name="q"'),'Search name matches existing handler');
-assert(home.includes('Part-number database') && home.includes('does not send data'),'Prototype limitations visible');
+assert(home.includes('part-number search') && home.includes('does not send data'),'Prototype limitations visible');
 assert(css.includes('@media(max-width:760px)'),'Mobile layout exists');
 assert(css.includes('prefers-reduced-motion'),'Reduced motion support exists');
 assert(home.includes('Pexels') && home.includes('NOT AN ETERNAL RISE PROJECT'),'Stock photography identified');
