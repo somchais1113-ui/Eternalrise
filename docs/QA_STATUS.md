@@ -41,3 +41,10 @@ Do not merge or deploy before review.
 - Home search still handles brand/category only. No actual part-number database or RFQ delivery.
 - Added `tests/homepage-integrity.mjs`; CI results must be checked after push.
 - Visual screenshots across breakpoints and live photo URL delivery are **not yet verified**.
+
+
+## Homepage V2 — real industrial photographs (9 Dec 2026)
+- Replaced older generic Pexels images with five genuine industrial equipment photographs from Unsplash, with provenance and license references.
+- Added real PLC/control cabinet and electrical connectivity photo cards; refined hero/engineering/manufacturing imagery.
+- Existing hash routes, search and RFQ draft behavior were not changed.
+- Still requires real browser visual QA and verification of image loading/performance; do not claim production readiness.
