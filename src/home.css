@@ -159,3 +159,91 @@
  .era-brand-list{grid-template-columns:repeat(2,1fr)}
 }
 @media(prefers-reduced-motion:reduce){.era-home *{transition:none!important;scroll-behavior:auto!important}}
+
+
+/* Homepage V2 — real photographed equipment, restrained editorial composition.
+ * Overrides only the Home visuals; catalog/services app styles remain untouched. */
+body:has(.era-home) .top-bar{display:none}
+body:has(.era-home) .header{background:#fff;border-bottom:1px solid #ececed;box-shadow:none;backdrop-filter:none}
+body:has(.era-home) .nav-wrap{min-height:78px}
+.era-home{--era-photo-ink:#1c1e22;--era-photo-red:#852f38;--era-photo-line:#e2e3e5}
+.era-hero{background:#fafafa;padding:32px 0 54px}
+.era-hero-grid{grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:5%}
+.era-hero h1{font-size:clamp(61px,6.1vw,92px);font-weight:650;letter-spacing:-.077em;line-height:1.025;margin:29px 0}
+.era-hero h1 em{color:var(--era-photo-red)}
+.era-hero-description{font-size:15px;max-width:510px;color:#65686e;line-height:1.85}
+.era-hero-copy{padding:10px 0}
+.era-kicker{color:#61656a}
+.era-hero-meta{margin-top:55px}
+.era-hero-image-frame{height:555px;border-radius:0;box-shadow:none;background:#d9dcdf}
+.era-hero-image{object-position:44% center;filter:none}
+.era-image-overlay,.era-visual-top,.era-visual-bottom,.era-visual-cross{display:none}
+.era-hero-caption{color:#767b80;margin-top:13px}
+.era-button{border-radius:1px;box-shadow:none}
+.era-finder-section{margin-top:0;border-bottom:1px solid #e2e3e5;background:#fff}
+.era-finder-shell{padding:24px 0;background:transparent;box-shadow:none;color:var(--era-photo-ink);grid-template-columns:.75fr 1.25fr}
+.era-finder-info .era-section-index{color:var(--era-photo-red)}
+.era-finder-info h2{font-size:23px;color:var(--era-photo-ink)}
+.era-finder-info p{color:#777b80}
+.era-finder-form{border:1px solid #d8d9dd;background:#fff}
+.era-finder-form .era-button{background:var(--era-photo-ink)}
+.era-finder-form .era-button:hover{background:var(--era-photo-red)}
+.era-categories-section{padding:94px 0 100px}
+.era-section-intro h2{font-size:clamp(40px,4.4vw,65px)}
+.era-real-photo-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:14px;margin-bottom:46px}
+.era-real-photo-card{display:block;position:relative;overflow:hidden;height:365px;background:#373d43;color:#fff}
+.era-real-photo{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.era-real-photo-card:hover .era-real-photo{transform:scale(1.035)}
+.era-real-photo-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(17,18,20,.79),transparent 56%);pointer-events:none}
+.era-real-photo-caption{position:absolute;z-index:2;bottom:22px;left:23px;right:23px;color:white;display:grid;grid-template-columns:1fr auto;align-items:end;gap:6px}
+.era-real-photo-caption small{display:block;grid-column:1/-1;font-size:10px;letter-spacing:.14em}
+.era-real-photo-caption strong{font-size:clamp(18px,2vw,25px);font-weight:650;letter-spacing:-.03em}
+.era-real-photo-caption span{font-size:22px}
+.era-category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-left:1px solid #e2e3e5;border-top:1px solid #e2e3e5}
+.era-category{border-radius:0;min-height:160px;border:0;border-right:1px solid #e2e3e5;border-bottom:1px solid #e2e3e5;padding:22px}
+.era-category:hover{background:#f8f8f8}
+.era-category h3{font-size:19px}
+.era-category-top{color:#92959a}
+.era-brands-section{background:#f6f7f8}
+.era-brand-label{border-radius:0;min-height:75px}
+.era-engineering-section{min-height:610px;background:#242529}
+.era-engineering-image{min-height:610px;filter:none}
+.era-engineering-content{padding:65px 7%}
+.era-engineering-photo-label{font-size:9px;letter-spacing:.1em}
+.era-solutions-section{padding:88px 0}
+.era-solutions-head h2{font-size:clamp(34px,3.7vw,52px)}
+.era-solutions-photo{height:330px;position:relative;overflow:hidden;background:#dedede;margin-bottom:16px}
+.era-production-photo{width:100%;height:100%;object-fit:cover;display:block}
+.era-solutions-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.45),transparent 38%);pointer-events:none}
+.era-solutions-photo span{position:absolute;z-index:1;bottom:19px;left:23px;color:#fff;font-size:10px;letter-spacing:.14em;font-weight:650}
+.era-solution{min-height:107px}
+.era-rfq-section:before{display:none}
+.era-photo-legal{font-size:10px;color:#94969a;line-height:1.6;padding:16px max(24px,calc((100vw - 1300px)/2));background:#fff}
+@media(max-width:1100px){.era-hero-image-frame{height:470px}.era-hero h1{font-size:clamp(53px,5.8vw,72px)}}
+@media(max-width:760px){
+body:has(.era-home) .nav-wrap{min-height:69px}
+.era-hero{padding:36px 0 30px}
+.era-hero-grid{grid-template-columns:1fr;gap:22px}
+.era-hero h1{font-size:clamp(48px,8.5vw,65px)}
+.era-hero-image-frame{height:385px}
+.era-hero-meta{margin-top:27px}
+.era-finder-section{margin-top:0}
+.era-finder-shell{grid-template-columns:1fr;padding:21px 0;gap:15px}
+.era-real-photo-grid{grid-template-columns:1fr;gap:12px;margin-bottom:34px}
+.era-real-photo-card{height:280px}
+.era-categories-section{padding:72px 0}
+.era-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.era-category{min-height:150px}
+.era-engineering-image{min-height:340px}
+.era-engineering-content{padding:58px 18px}
+.era-solutions-photo{height:255px}
+}
+@media(max-width:470px){
+.era-hero h1{font-size:45px}
+.era-hero-image-frame{height:295px}
+.era-category-grid{grid-template-columns:1fr}
+.era-category{min-height:117px}
+.era-real-photo-card{height:245px}
+.era-finder-form{flex-direction:column}
+.era-finder-form .era-button{width:100%}
+}
