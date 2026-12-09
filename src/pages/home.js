@@ -2,21 +2,36 @@
 (function () {
   'use strict';
   const photograph = Object.freeze({
-    hero: {
-      url: 'https://images.pexels.com/photos/33706880/pexels-photo-33706880.jpeg?auto=compress&cs=tinysrgb&w=1800',
-      source: 'https://www.pexels.com/photo/industrial-electrical-control-room-interior-33706880/',
-      credit: 'Shameer Vayalakkad Hydrose / Pexels'
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1780034766228-3fd70d9463c3?auto=format&fit=crop&w=1600&q=82",
+      "source": "https://unsplash.com/photos/industrial-control-panel-with-electronic-modules-and-colorful-wiring-UEx6fTODHzI",
+      "credit": "Raymond Sime / Unsplash"
     },
-    engineering: {
-      url: 'https://images.pexels.com/photos/37769416/pexels-photo-37769416.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      source: 'https://www.pexels.com/photo/industrial-worker-operating-control-panel-37769416/',
-      credit: 'Visen Group / Pexels'
+    "engineering": {
+      "url": "https://images.unsplash.com/photo-1716191299980-a6e8827ba10b?auto=format&fit=crop&w=1400&q=80",
+      "source": "https://unsplash.com/photos/blue-industrial-robot-arm-in-factory-sz1CHL7Pky0",
+      "credit": "Homa Appliances / Unsplash"
+    },
+    "cabinet": {
+      "url": "https://images.unsplash.com/photo-1780034766295-43db0f2a0fb7?auto=format&fit=crop&w=1500&q=80",
+      "source": "https://unsplash.com/photos/industrial-electrical-control-panel-with-wiring-and-electronic-components-KDkU44ikiko",
+      "credit": "Raymond Sime / Unsplash"
+    },
+    "wiring": {
+      "url": "https://images.unsplash.com/photo-1783419482520-2f8b80a40369?auto=format&fit=crop&w=1400&q=80",
+      "source": "https://unsplash.com/photos/electrical-control-panel-with-multiple-modules-and-intricate-wiring-lTAh5dGmN-8",
+      "credit": "Aleksandr Lyaptsev / Unsplash"
+    },
+    "manufacturing": {
+      "url": "https://images.unsplash.com/photo-1716191300020-b52dec5b70a8?auto=format&fit=crop&w=1500&q=80",
+      "source": "https://unsplash.com/photos/a-line-of-electrical-equipment-in-a-factory-ERXFD4jLpJc",
+      "credit": "Homa Appliances / Unsplash"
     }
   });
   const photo = (item, className, alt, priority=false) =>
     '<img class="' + className + '" src="' + item.url + '" alt="' + alt + '" ' +
     'loading="' + (priority ? 'eager' : 'lazy') + '" decoding="async" ' +
-    (priority ? 'fetchpriority="high" ' : '') + 'width="1400" height="900">';
+    (priority ? 'fetchpriority="high" ' : '') + 'data-actual-photo="true" width="1400" height="900">';
 
   function render({brands, categories, services, esc, go}) {
     const featuredCategoryIds = ['control', 'drives', 'sensors', 'power', 'safety', 'connectivity'];
@@ -42,8 +57,8 @@
       '<section class="era-hero" aria-labelledby="era-hero-title"><div class="era-container era-hero-grid">' +
         '<div class="era-hero-copy">' +
           '<div class="era-kicker"><span class="era-kicker-line"></span> INDUSTRIAL AUTOMATION / ENGINEERING</div>' +
-          '<h1 id="era-hero-title">Control.<br>Connect.<br><em>Move forward.</em></h1>' +
-          '<p class="era-hero-description">Industrial automation products and engineering services for modern operations. Find components, explore technologies and discuss your requirements.</p>' +
+          '<h1 id="era-hero-title">Industrial<br>automation.<br><em>Made practical.</em></h1>' +
+          '<p class="era-hero-description">Industrial control products and practical engineering services, from selecting components to improving automated systems.</p>' +
           '<div class="era-hero-actions">' +
             '<a class="era-button era-button-primary" href="#/products">Explore products <span aria-hidden="true">↗</span></a>' +
             '<a class="era-text-link" href="#/services">Explore our services <span aria-hidden="true">↗</span></a>' +
@@ -52,12 +67,12 @@
         '</div>' +
         '<div class="era-hero-visual">' +
           '<div class="era-hero-image-frame">' +
-            photo(photograph.hero,'era-hero-image','Concept photograph of industrial electrical control cabinets; not an Eternal Rise installation.',true) +
+            photo(photograph.hero,'era-hero-image','Real industrial PLC and control modules; illustrative photograph, not an Eternal Rise project.',true) +
             '<div class="era-image-overlay"></div>' +
-            '<div class="era-visual-top"><span>PRECISION / INDUSTRY</span><span>01 — 03</span></div>' +
-            '<div class="era-visual-bottom"><span>Industrial<br>Control Systems</span><span class="era-visual-cross" aria-hidden="true">+</span></div>' +
+            '<div class="era-visual-top"><span>CONTROL TECHNOLOGY</span><span>INDUSTRIAL SYSTEMS</span></div>' +
+            '<div class="era-visual-bottom"><span>Control<br>Technology</span><span class="era-visual-cross" aria-hidden="true">+</span></div>' +
           '</div>' +
-          '<div class="era-hero-caption">CONCEPT PHOTOGRAPHY — NOT AN ETERNAL RISE PROJECT</div>' +
+          '<div class="era-hero-caption">REAL EQUIPMENT PHOTOGRAPHY · NOT COMPANY PROJECTS</div>' +
         '</div>' +
       '</div></section>' +
 
@@ -81,6 +96,14 @@
           '<h2 id="era-categories-title">Engineered for<br><em>every application.</em></h2></div>' +
           '<div class="era-section-aside"><p>Explore proposed industrial product groups, organized for engineers and purchasing teams.</p>' +
           '<a class="era-inline-action" href="#/products">All categories <span aria-hidden="true">↗</span></a></div></div>' +
+        '<div class="era-real-photo-grid">' +
+        '<a class="era-real-photo-card era-real-photo-card-large" href="#/category/control">' +
+          photo(photograph.cabinet,'era-real-photo','Real industrial control cabinet with PLCs, supplies, terminals and wiring.') +
+          '<div class="era-real-photo-caption"><small>01 / CONTROL SYSTEMS</small><strong>Industrial Controls</strong><span aria-hidden="true">↗</span></div></a>' +
+        '<a class="era-real-photo-card" href="#/category/connectivity">' +
+          photo(photograph.wiring,'era-real-photo','Actual wiring and control modules inside an industrial automation cabinet.') +
+          '<div class="era-real-photo-caption"><small>02 / CONNECTIVITY</small><strong>Electrical Connectivity</strong><span aria-hidden="true">↗</span></div></a>' +
+      '</div>' +
         '<div class="era-category-grid">' + categoryList + '</div>' +
       '</div></section>' +
 
@@ -93,7 +116,7 @@
       '</div></section>' +
 
       '<section class="era-engineering-section" aria-labelledby="era-engineering-title"><div class="era-engineering-media">' +
-         photo(photograph.engineering,'era-engineering-image','Concept photograph of a technician operating an industrial control panel; not Eternal Rise staff.') +
+         photo(photograph.engineering,'era-engineering-image','Real robotic arm in an automated factory; illustrative photograph, not an Eternal Rise project.') +
          '<span class="era-engineering-photo-label">ENGINEERING / CONTROL</span>' +
        '</div><div class="era-engineering-content">' +
          '<span class="era-section-index">04 / ENGINEERING EXPERTISE</span>' +
@@ -106,6 +129,9 @@
       '<section class="era-solutions-section" aria-labelledby="era-solutions-title"><div class="era-container">' +
         '<div class="era-solutions-head"><span class="era-section-index">05 / APPLICATION AREAS</span>' +
         '<h2 id="era-solutions-title">Built around your application.</h2></div>' +
+        '<div class="era-solutions-photo">' +
+          photo(photograph.manufacturing,'era-production-photo','Real automated production machinery, illustrative and not an Eternal Rise company project.') +
+          '<span>REAL AUTOMATION EQUIPMENT</span></div>' +
         '<div class="era-solutions-grid">' +
         [['01','Power Distribution'],['02','Process Control'],['03','Electrical Installation']].map(([n,label]) =>
           '<a href="#/solutions" class="era-solution"><span>' + n + '</span><strong>' + label + '</strong><b aria-hidden="true">↗</b></a>'
@@ -118,7 +144,7 @@
         '<p>Share a product, category or project brief. The current prototype creates an RFQ draft; it does not send data.</p></div>' +
         '<a class="era-button era-button-light" href="#/rfq">Prepare an RFQ <span aria-hidden="true">↗</span></a>' +
       '</div></section>' +
-      '</div>'
+      '<div class="era-photo-legal">Real photographed industrial equipment from third parties; not Eternal Rise company installations or inventory.</div></div>'
     );
   }
   window.ERA_HOME = Object.freeze({render, photograph});
