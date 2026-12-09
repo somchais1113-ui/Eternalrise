@@ -28,3 +28,9 @@ Do not merge or deploy before review.
 - Added automated static/catalog integrity tests and GitHub Actions workflow.
 - No existing route implementation was modified by this structure commit.
 - Passing CI confirms only static checks, **not** live/browser/mobile RFQ testing.
+
+## Brand update — 9 Dec 2026
+
+- Switched the header/footer to the user-provided Eternal Rise primary logo reference.
+- Replaced proposed Blue/Cyan theme with Charcoal/Burgundy across the existing stylesheet, without modifying routes or RFQ behavior.
+- Added brand identity static guard; visual/browser checks and final vector/asset QA remain pending.

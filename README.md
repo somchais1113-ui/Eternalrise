@@ -71,3 +71,7 @@ The runtime remains the static `index.html` + `src/app.js` + `src/data.js` + `sr
 Run `npm run qa:static` (Node 20+) for dependency-free checks. These tests **do not** replace real desktop/mobile browser QA.
 
 Keep the repository PUBLIC-content-safe. Do not upload confidential files or unapproved official logos.
+
+## Owner-confirmed brand direction (9 Dec 2026)
+
+The company logo and charcoal/burgundy palette supersede the earlier Navy/Blue/Cyan prototype. The original user-supplied logo screenshot was adapted to a white-margin-cropped WebP *reference* for the prototype; no geometry was redrawn. See `docs/BRAND_IDENTITY.md`. Use an unclipped vector/high-resolution source for production. The project remains in Draft PR #1 and has not been deployed.

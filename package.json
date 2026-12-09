@@ -5,7 +5,7 @@
   "description": "Eternal Rise Automation corporate + industrial product catalog prototype",
   "scripts": {
     "check": "node --check src/data.js && node --check src/app.js",
-    "test": "node tools/qa-static.mjs && node tests/catalog-integrity.mjs && node tests/repository-structure.mjs",
+    "test": "node tools/qa-static.mjs && node tests/catalog-integrity.mjs && node tests/repository-structure.mjs && node tests/brand-identity.mjs",
     "qa:static": "npm run check && npm test"
   },
   "engines": {

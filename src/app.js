@@ -33,8 +33,9 @@
     return '<div class="top-bar"><div class="container">Industrial Automation Products & Engineering Services' +
       '<span>☎ <a href="tel:+6621367992">' + esc(company.phone) + '</a></span></div></div>' +
       '<header class="header"><div class="container nav-wrap">' +
-      '<a class="wordmark" href="#/" aria-label="Eternal Rise home"><span class="symbol" aria-hidden="true">ER</span>' +
-      '<span class="wordmark-text"><strong>ETERNAL RISE</strong><small>INDUSTRIAL AUTOMATION</small></span></a>' +
+      '<a class="wordmark" href="#/" aria-label="Eternal Rise Automation home">' +
+      '<img class="brand-logo" src="./assets/approved/company/eternal-rise-logo-reference.webp" ' +
+      'alt="Eternal Rise Automation Co., Ltd." width="326" height="114"></a>' +
       '<button class="mobile-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ <span class="sr-only">Toggle navigation</span></button>' +
       '<nav id="main-nav" class="nav" aria-label="Main navigation">' +
       links.map(([slug,label]) => '<a class="' + (active === slug ? 'active' : '') +
@@ -45,7 +46,8 @@
     return '<section class="cta-band"><div class="container cta-content"><div><span class="eyebrow">LET’S WORK TOGETHER</span>' +
       '<h2>Have a technical requirement?</h2><p>Tell us what you need. Start a quotation draft or contact our team.</p></div>' +
       '<a class="btn btn-light" href="#/rfq">Request a Quote ↗</a></div></section>' +
-      '<footer class="footer"><div class="container footer-grid"><div><h3>ETERNAL RISE</h3>' +
+      '<footer class="footer"><div class="container footer-grid"><div><div class="footer-logo-frame">' +
+      '<img src="./assets/approved/company/eternal-rise-logo-reference.webp" alt="Eternal Rise Automation Co., Ltd." width="326" height="114"></div>' +
       '<p>' + esc(company.th) + '</p><p>Industrial automation products and engineering services.</p>' +
       '<small>Design prototype — not an official company logo or production website.</small></div>' +
       '<div><strong>Explore</strong><a href="#/products">Products</a><a href="#/brands">Brands</a>' +

@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+const base=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const css=fs.readFileSync(path.join(base,'src/styles.css'),'utf8');
+const app=fs.readFileSync(path.join(base,'src/app.js'),'utf8');
+const html=fs.readFileSync(path.join(base,'index.html'),'utf8');
+const logoPath='assets/approved/company/eternal-rise-logo-reference.webp';
+const logo=fs.readFileSync(path.join(base,logoPath));
+assert.equal(logo.toString('ascii',0,4),'RIFF','Logo should be a WebP RIFF file');
+assert.equal(logo.toString('ascii',8,12),'WEBP','Logo format should be WebP');
+assert(css.includes('--brand-primary:#852F38'),'Burgundy brand token required');
+assert(css.includes('--brand-charcoal:#302D2E'),'Charcoal brand token required');
+assert(!css.includes('--blue:'),'Old blue design token must not remain');
+assert(app.includes(logoPath),'Real logo image should be used in app layout');
+assert(html.includes('content="#302D2E"'),'HTML theme color should match brand');
+console.log('PASS: Master logo integration and corporate palette references');
