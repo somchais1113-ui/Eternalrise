@@ -86,3 +86,8 @@ Homepage has an original editorial hero, real-but-stock concept photography, dem
 - `tests/homepage-integrity.mjs` — load order, route and demo-state checks.
 
 Stock photos are **not company-owned project photos**. Do not present them as completed works. Images load from Pexels on client; check in a real browser before release.
+
+
+## Real photography update — Homepage V2
+
+The homepage now prioritizes five verified-source photographs of real industrial PLC/control equipment, wiring and automation. It no longer uses the previous generic Pexels concept imagery. Source credits, license limitations and remaining production checks are in docs/REAL_IMAGE_ASSETS.md. Photos are illustrative third-party equipment, **not** Eternal Rise product inventory or completed projects. Images are remotely hosted during prototype development.
