@@ -60,28 +60,7 @@
       '<div class="container footer-bottom">© Eternal Rise Automation · Website V2 concept · Assets pending verification</div></footer>';
   }
   function home() {
-    return '<section class="hero"><div class="container hero-layout"><div><span class="eyebrow light">YOUR PARTNER IN INDUSTRIAL AUTOMATION</span>' +
-      '<h1>Smarter Solutions.<br><em>Stronger Operations.</em></h1>' +
-      '<p>Industrial automation products and engineering support — helping businesses find suitable control and electrical solutions.</p>' +
-      '<div class="hero-actions"><a class="btn btn-primary" href="#/products">Explore Products ↗</a>' +
-      '<a class="btn btn-outline" href="#/services">Engineering Services</a></div></div>' +
-      '<div class="hero-art" role="img" aria-label="Technical line illustration of industrial automation">' +
-      '<span class="hero-chip">PLC</span><span class="hero-chip second">HMI</span><span class="hero-chip third">DRIVE</span>' +
-      '<div class="grid-art"></div></div></div></section>' +
-      '<section class="finder container"><div><span class="eyebrow">PRODUCT DISCOVERY</span><h2>Find what you need</h2>' +
-      '<p>Search by product category, brand or keyword.</p></div>' +
-      '<form id="global-search" class="search-form"><label class="sr-only" for="home-search">Search catalog</label>' +
-      '<input id="home-search" name="q" type="search" placeholder="Search PLC, Inverter, Sensor, Brand...">' +
-      '<button class="btn btn-primary" type="submit">Search ↗</button></form></section>' +
-      '<section class="section container">' + section('PRODUCT RANGE','Industrial Product Categories',
-        'Explore our proposed catalog structure, based on equipment described on the original website.','View all products','products') +
-      '<div class="category-grid">' + categories.slice(0,8).map(categoryCard).join('') + '</div></section>' +
-      '<section class="section surface"><div class="container">' +
-      section('MANUFACTURER DIRECTORY','Product Brands','Browse source-site brand pages. Availability and distributor status require confirmation.','All brands','brands') +
-      '<div class="brand-grid">' + brands.slice(0,8).map(brandCard).join('') + '</div></div></section>' +
-      '<section class="section container">' + section('ENGINEERING EXPERTISE','Beyond Product Supply',
-        'Automation consultation, electrical control and machine modernization services.','Explore services','services') +
-      '<div class="service-grid">' + services.map(serviceCard).join('') + '</div></section>';
+    return window.ERA_HOME.render({brands, categories, services, esc, go});
   }
   function products(params) {
     const raw = params.get('q') || '';
