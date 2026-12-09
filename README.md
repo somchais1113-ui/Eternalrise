@@ -71,3 +71,18 @@ The runtime remains the static `index.html` + `src/app.js` + `src/data.js` + `sr
 Run `npm run qa:static` (Node 20+) for dependency-free checks. These tests **do not** replace real desktop/mobile browser QA.
 
 Keep the repository PUBLIC-content-safe. Do not upload confidential files or unapproved official logos.
+
+## Owner-confirmed brand direction (9 Dec 2026)
+
+The company logo and charcoal/burgundy palette supersede the earlier Navy/Blue/Cyan prototype. The original user-supplied logo screenshot was adapted to a white-margin-cropped WebP *reference* for the prototype; no geometry was redrawn. See `docs/BRAND_IDENTITY.md`. Use an unclipped vector/high-resolution source for production. The project remains in Draft PR #1 and has not been deployed.
+
+## Homepage High-Fidelity V1 (9 Dec 2026)
+
+Homepage has an original editorial hero, real-but-stock concept photography, demo product search, six category routes, selected manufacturer directory, engineering services and an RFQ draft CTA. Layout direction references Vention (editorial), Festo (findability) and Rittal (premium technical style).
+
+- `src/pages/home.js` — Homepage rendering module; other pages remain in `src/app.js`.
+- `src/home.css` — namespaced responsive homepage design, without altering catalog styling.
+- `docs/HOMEPAGE_V1_DESIGN.md` — content hierarchy, source attribution, restrictions and QA.
+- `tests/homepage-integrity.mjs` — load order, route and demo-state checks.
+
+Stock photos are **not company-owned project photos**. Do not present them as completed works. Images load from Pexels on client; check in a real browser before release.

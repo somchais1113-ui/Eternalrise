@@ -28,3 +28,16 @@ Do not merge or deploy before review.
 - Added automated static/catalog integrity tests and GitHub Actions workflow.
 - No existing route implementation was modified by this structure commit.
 - Passing CI confirms only static checks, **not** live/browser/mobile RFQ testing.
+
+## Brand update — 9 Dec 2026
+
+- Switched the header/footer to the user-provided Eternal Rise primary logo reference.
+- Replaced proposed Blue/Cyan theme with Charcoal/Burgundy across the existing stylesheet, without modifying routes or RFQ behavior.
+- Added brand identity static guard; visual/browser checks and final vector/asset QA remain pending.
+
+## Homepage High-Fidelity V1 (9 December 2026)
+- Added editorial Homepage with a scoped stylesheet, without changing existing catalog/services/RFQ page behavior.
+- Uses royalty-free Pexels source references for temporary conceptual photography; not Eternal Rise work.
+- Home search still handles brand/category only. No actual part-number database or RFQ delivery.
+- Added `tests/homepage-integrity.mjs`; CI results must be checked after push.
+- Visual screenshots across breakpoints and live photo URL delivery are **not yet verified**.

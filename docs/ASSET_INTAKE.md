@@ -18,3 +18,7 @@
 
 ### Current state
 `tools/asset-manifest.json`: 31 URLs observed on legacy website; **not necessarily 31 unique downloaded files**. `docs/brand-source-pages.csv`: 25 legacy brand links; **not proof of official distributorship**. No official logo assets have yet been imported.
+
+## Company brand reference added — 2026-12-09
+
+The project owner provided a company logo screenshot and confirmed it is the official primary logo and palette. The cropped WebP in `assets/approved/company/` is permissible as a **prototype reference**; the original master vector, ownership verification and production-resolution asset are still pending. Do not upscale this image and describe it as an original vector. Third-party/manufacturer logos remain unapproved.
