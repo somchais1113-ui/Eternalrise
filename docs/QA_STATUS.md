@@ -22,3 +22,9 @@
 - [ ] Confirm deployment and SEO migration
 
 Do not merge or deploy before review.
+
+## v0.2 scaffold additions
+- Added folder map, schema contracts, asset-intake policy and P0/P1 backlog.
+- Added automated static/catalog integrity tests and GitHub Actions workflow.
+- No existing route implementation was modified by this structure commit.
+- Passing CI confirms only static checks, **not** live/browser/mobile RFQ testing.

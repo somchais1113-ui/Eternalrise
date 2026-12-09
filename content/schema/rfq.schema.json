@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RFQ payload — future backend contract (NOT ENABLED)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contactName",
+    "email",
+    "requestType",
+    "requirements",
+    "consent"
+  ],
+  "properties": {
+    "contactName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "companyName": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "requestType": {
+      "type": "string",
+      "enum": [
+        "product",
+        "service",
+        "general"
+      ]
+    },
+    "requirements": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 10000
+    },
+    "consent": {
+      "const": true
+    },
+    "sourcePage": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "description",
+          "quantity"
+        ],
+        "properties": {
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "brandId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "partNumber": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quantity": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    }
+  }
+}

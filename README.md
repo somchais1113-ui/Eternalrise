@@ -56,3 +56,18 @@ Open `http://localhost:8080` and navigate the hash-based pages. No install step 
 - Browser visual QA, real mobile QA and production validation remain outstanding.
 
 **Original website:** https://www.eternalrise-a.com/
+
+## Development folders and quality checks (v0.2)
+
+The runtime remains the static `index.html` + `src/app.js` + `src/data.js` + `src/styles.css` implementation; new modular folders are **preparation**, not a completed refactor.
+
+- `src/components/`, `src/pages/`, `src/lib/` — staged modularization paths.
+- `content/schema/` — proposed content schemas; no live CMS or API.
+- `assets/approved/` — media with verified web-use rights only.
+- `assets/original/` — ignored local area for restricted originals.
+- `tests/`, `.github/workflows/` — catalog, route and structure static checks.
+- `docs/PROJECT_STRUCTURE.md`, `docs/ASSET_INTAKE.md`, `docs/CONTENT_MODEL.md`, `docs/IMPLEMENTATION_BACKLOG.md` — handoff documentation.
+
+Run `npm run qa:static` (Node 20+) for dependency-free checks. These tests **do not** replace real desktop/mobile browser QA.
+
+Keep the repository PUBLIC-content-safe. Do not upload confidential files or unapproved official logos.

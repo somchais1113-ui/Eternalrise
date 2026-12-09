@@ -1,0 +1,14 @@
+{
+  "name": "eternalrise-website",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Eternal Rise Automation corporate + industrial product catalog prototype",
+  "scripts": {
+    "check": "node --check src/data.js && node --check src/app.js",
+    "test": "node tools/qa-static.mjs && node tests/catalog-integrity.mjs && node tests/repository-structure.mjs",
+    "qa:static": "npm run check && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
