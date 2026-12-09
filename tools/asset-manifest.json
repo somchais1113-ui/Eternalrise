@@ -1,0 +1,162 @@
+{
+  "source_site": "https://www.eternalrise-a.com/",
+  "extracted_on": "2026-12-09",
+  "verification_note": "Image URLs observed on live pages; files have NOT been downloaded or verified. No official company logo obtainable in the audit environment.",
+  "assets": [
+    {
+      "id": "home-slide-1",
+      "type": "legacy_home_slider",
+      "url": "https://image.makewebcdn.com/makeweb/m_1920x0/LZDXOFWMF/Home%2FSlide_1_.png?v=202405291424"
+    },
+    {
+      "id": "home-slide-2",
+      "type": "legacy_home_slider",
+      "url": "https://image.makewebcdn.com/makeweb/m_1920x0/LZDXOFWMF/Home%2FSlide_2_.png?v=202405291424"
+    },
+    {
+      "id": "home-slide-3",
+      "type": "legacy_home_slider",
+      "url": "https://image.makewebcdn.com/makeweb/m_1920x0/LZDXOFWMF/Home%2FSlide_3_.png?v=202405291424"
+    },
+    {
+      "id": "home-slide-4",
+      "type": "legacy_home_slider",
+      "url": "https://image.makewebcdn.com/makeweb/m_1920x0/LZDXOFWMF/Home%2FSlide_4_.png?v=202405291424"
+    },
+    {
+      "id": "home-slide-5",
+      "type": "legacy_home_slider",
+      "url": "https://image.makewebcdn.com/makeweb/m_1920x0/LZDXOFWMF/Home%2FSlide_5_.png?v=202405291424"
+    },
+    {
+      "id": "home-zone-1",
+      "type": "legacy_home_graphic",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/Home/zone1_2_.png"
+    },
+    {
+      "id": "products-cover",
+      "type": "legacy_product_graphic",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/Home/Slide_1_.png"
+    },
+    {
+      "id": "legacy-product-1",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/1.jpg"
+    },
+    {
+      "id": "legacy-product-2",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/2.jpg"
+    },
+    {
+      "id": "legacy-product-3",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/3.jpg"
+    },
+    {
+      "id": "legacy-product-4",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/4.jpg"
+    },
+    {
+      "id": "legacy-product-5",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/5.jpg"
+    },
+    {
+      "id": "legacy-product-6",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/6.jpg"
+    },
+    {
+      "id": "legacy-product-7",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/7.jpg"
+    },
+    {
+      "id": "legacy-product-8",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/8.jpg"
+    },
+    {
+      "id": "legacy-product-9",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/9.jpg"
+    },
+    {
+      "id": "legacy-product-10",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/10.jpg"
+    },
+    {
+      "id": "legacy-product-11",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/11.jpg"
+    },
+    {
+      "id": "legacy-product-12",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/12.jpg"
+    },
+    {
+      "id": "legacy-product-13",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/13.jpg"
+    },
+    {
+      "id": "legacy-product-14",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/14.jpg"
+    },
+    {
+      "id": "legacy-product-15",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/15.jpg"
+    },
+    {
+      "id": "legacy-product-16",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/16.jpg"
+    },
+    {
+      "id": "legacy-product-17",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/17.jpg"
+    },
+    {
+      "id": "legacy-product-18",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/18.jpg"
+    },
+    {
+      "id": "legacy-product-19",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/19.jpg"
+    },
+    {
+      "id": "legacy-product-21",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/21.jpg"
+    },
+    {
+      "id": "legacy-product-22",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/22.jpg"
+    },
+    {
+      "id": "legacy-product-23",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/23.jpg"
+    },
+    {
+      "id": "legacy-product-24",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/24.jpg"
+    },
+    {
+      "id": "legacy-product-25",
+      "type": "legacy_product_image",
+      "url": "https://image.makewebeasy.net/makeweb/m_1920x0/LZDXOFWMF/product/25.jpg"
+    }
+  ]
+}

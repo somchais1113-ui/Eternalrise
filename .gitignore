@@ -1,0 +1,23 @@
+# Local dependencies and environment secrets
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+coverage/
+dist/
+.cache/
+
+# Source/legacy assets must stay local until reviewed and explicitly approved.
+# Only assets/approved may contain vetted, publishable media.
+assets/original/**
+!assets/original/README.md
+
+# Working copies of original exports and private supplier materials
+*.psd
+*.ai
+*.indd
+*.sketch
+*.fig
+*.key
